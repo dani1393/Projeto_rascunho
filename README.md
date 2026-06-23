@@ -1,3 +1,5 @@
+<img width="1024" height="1536" alt="file_00000000e3dc720e898cbcb4d9ad5f20" src="https://github.com/user-attachments/assets/544bd41e-3d83-4494-8e40-7750684228d3" />
+
 DOCUMENTAÇÃO DO MVP - CURRENT
 Rede Social Minimalista de Identidade Cultural
 Versão: 2.0 (Atualizada para Mobile Nativo Cross-Platform via Expo)
@@ -177,3 +179,4 @@ Modifica um item de sua própria curadoria (ex: altera seu livro favorito).
 Essa alteração aciona um gatilho automático que publica um cartão na coleção de atividades.
 A modificação propaga-se organicamente para o feed dos seguidores, motivando visitas recorrentes.
 Meta de Validação: Mensurar a retenção de usuários baseada unicamente no interesse genuíno por curadoria de estética cultural e identidade mútua mutável, sem apelo a gatilhos inflados de engajamento artificial.
+
